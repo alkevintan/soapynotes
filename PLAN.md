@@ -84,5 +84,5 @@ EHR integration, speaker diarisation / ambient scribe, multi-language, cloud syn
 - [x] Skeleton rows while the notes list first loads
 
 ## Phase 11: Publish
-- [~] README, first commit, public GitHub repo
-- [ ] Alpha release with APK
+- [x] README, first commit, public GitHub repo
+- [x] Alpha release with APK (v0.1.0-alpha)
